@@ -36,6 +36,7 @@
 
 - [AI Fairness 360 (AIF360)](https://aif360.mybluemix.net/) - A comprehensive toolkit by IBM for detecting and mitigating bias in machine learning models.
 - [Fairlearn](https://fairlearn.org/) - A Python library to assess and improve fairness in machine learning models.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [What-If Tool](https://pair-code.github.io/what-if-tool/) - An interactive tool by Google’s PAIR team for investigating machine learning models and their fairness.
 - [FAT Forensics](https://fat-forensics.org/) - A toolkit for assessing fairness, accountability, and transparency in AI systems.
 - [Themis-ML](https://github.com/cosmicBboy/themis-ml) - A library for testing discrimination in machine learning models.
